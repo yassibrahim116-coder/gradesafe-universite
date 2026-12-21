@@ -7,6 +7,7 @@
   @include('partials.head')
 </head>
 <body class="bg-background font-sans text-slate-900">
+<a href="#main-content" class="sr-only fixed left-4 top-3 z-50 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white focus:not-sr-only">Aller au contenu</a>
 @php
   $u = auth()->user();
   $all = ['admin', 'scolarite', 'enseignant', 'etudiant'];
@@ -77,7 +78,7 @@
     </div>
   </aside>
 
-  <main class="min-w-0 flex-1">
+  <main id="main-content" class="min-w-0 flex-1">
     <header class="sticky top-0 z-30 flex h-16 items-center justify-between gap-3 border-b border-slate-200 bg-white px-4 md:px-8">
       <div class="flex items-center gap-3">
         <button id="menu-toggle" type="button" class="flex size-9 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 md:hidden" aria-label="Menu"><span class="material-symbols-outlined">menu</span></button>

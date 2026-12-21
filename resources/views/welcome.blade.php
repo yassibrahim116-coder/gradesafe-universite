@@ -37,5 +37,9 @@
   </section>
 
   <p class="pb-10 text-center text-sm text-slate-500">Vous avez déjà un compte ? <a href="{{ route('login') }}" class="font-bold text-primary">Connectez-vous</a></p>
+
+  <footer class="border-t border-slate-200 px-5 py-6 text-center text-xs text-slate-400">
+    © {{ date('Y') }} {{ setting('university_name') }} · Plateforme GradeSafe
+  </footer>
 </body>
 </html>
